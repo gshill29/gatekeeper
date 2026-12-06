@@ -1,0 +1,37 @@
+{
+ "ok": true,
+ "binary": "/home/claude/gatekeeper/tests/hooks/build/g4_template_gcc",
+ "hook": "0x401180",
+ "open": "0x401170",
+ "size": 64,
+ "paths": 1,
+ "explore_s": 0.09,
+ "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun buf () (_ BitVec 512))\n(declare-fun len () (_ BitVec 64))\n(assert\n (let ((?x26 ((_ extract 431 424) buf)))\n(let (($x501 (= ?x26 (bvadd ((_ extract 487 480) buf) ((_ extract 495 488) buf) ((_ extract 503 496) buf) ((_ extract 511 504) buf)))))\n(let (($x16 (= ((_ extract 439 435) buf) (_ bv0 5))))\n(let ((?x1717 ((_ extract 447 440) buf)))\n(let (($x1894 (= ?x1717 (_ bv5 8))))\n(let ((?x520 ((_ extract 487 480) buf)))\n(let (($x2069 (= ?x520 (_ bv200 8))))\n(let ((?x393 ((_ extract 495 488) buf)))\n(let (($x2307 (= ?x393 (_ bv110 8))))\n(let ((?x518 ((_ extract 503 496) buf)))\n(let (($x1829 (= ?x518 (_ bv51 8))))\n(let ((?x382 ((_ extract 511 504) buf)))\n(let (($x1465 (= ?x382 (_ bv206 8))))\n(let (($x366 (not (bvsle len (_ bv23 64)))))\n(let (($x121 (bvule ((_ extract 6 0) len) (_ bv64 7))))\n(let (($x125 (= ((_ extract 63 7) len) (_ bv0 57))))\n(let (($x209 (or (not (= ((_ extract 63 1) len) (_ bv0 63))) (= ((_ extract 0 0) len) (_ bv1 1)))))\n(and $x209 $x125 $x121 $x366 $x1465 $x1829 $x2307 $x2069 $x1894 $x16 $x501)))))))))))))))))))\n(check-sat)\n",
+ "solvable": "sat",
+ "input_hex": "ce336ec80000000005003700000000000000000000000000",
+ "min_len": 24,
+ "fixed_bytes": {
+  "0": "ce",
+  "1": "33",
+  "2": "6e",
+  "3": "c8",
+  "8": "05",
+  "10": "37"
+ },
+ "constrained_bytes": [
+  9
+ ],
+ "profile": {
+  "0": "fixed",
+  "1": "fixed",
+  "2": "fixed",
+  "3": "fixed",
+  "8": "fixed",
+  "9": 8,
+  "10": "fixed"
+ },
+ "solve_s": 0.16,
+ "wall_s": 0.25,
+ "runs_open": true,
+ "wrong_input_closed": true
+}

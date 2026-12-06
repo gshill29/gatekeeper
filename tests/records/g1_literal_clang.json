@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "binary": "/home/claude/gatekeeper/tests/hooks/build/g1_literal_clang",
+ "hook": "0x401150",
+ "open": "0x401140",
+ "size": 64,
+ "paths": 1,
+ "explore_s": 0.06,
+ "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun buf () (_ BitVec 512))\n(declare-fun len () (_ BitVec 64))\n(assert\n (let ((?x137 (bvnot ((_ extract 482 480) buf))))\n(let ((?x134 ((_ extract 483 483) buf)))\n(let ((?x133 (bvnot ((_ extract 486 484) buf))))\n(let ((?x130 ((_ extract 487 487) buf)))\n(let ((?x200 (concat (bvnot ((_ extract 462 462) buf)) ((_ extract 461 461) buf) (bvnot ((_ extract 460 459) buf)) ((_ extract 458 457) buf) (bvnot ((_ extract 456 456) buf)) ((_ extract 471 471) buf) (bvnot ((_ extract 470 470) buf)) ((_ extract 469 467) buf) (bvnot ((_ extract 466 466) buf)) ((_ extract 465 465) buf) (bvnot ((_ extract 464 464) buf)) ((_ extract 479 479) buf) (bvnot ((_ extract 478 478) buf)) ((_ extract 477 476) buf) (bvnot ((_ extract 475 475) buf)) ((_ extract 474 474) buf) (bvnot ((_ extract 473 472) buf)) ?x130 ?x133 ?x134 ?x137)))\n(let ((?x199 (concat ?x133 ?x134 ?x137 (bvnot ((_ extract 495 495) buf)) ((_ extract 494 494) buf) (bvnot ((_ extract 493 493) buf)) ((_ extract 492 488) buf) ((_ extract 503 501) buf) (bvnot ((_ extract 500 500) buf)) ((_ extract 499 498) buf) (bvnot ((_ extract 497 496) buf)) (bvnot ((_ extract 511 511) buf)) ((_ extract 510 508) buf) (bvnot ((_ extract 507 504) buf)))))\n(let (($x209 (= (bvor ?x199 ?x200) (_ bv0 31))))\n(let (($x12 (bvsle (_ bv7 64) len)))\n(let (($x57 (bvule ((_ extract 6 0) len) (_ bv64 7))))\n(let (($x54 (= ((_ extract 63 7) len) (_ bv0 57))))\n(let (($x48 (or (not (= ((_ extract 63 1) len) (_ bv0 63))) (= ((_ extract 0 0) len) (_ bv1 1)))))\n(and $x48 $x54 $x57 $x12 $x209 (not (or (= ((_ extract 463 463) buf) (_ bv1 1)) (= ?x130 (_ bv1 1)))))))))))))))))\n(check-sat)\n",
+ "solvable": "sat",
+ "input_hex": "8f13a0774b4559",
+ "min_len": 7,
+ "fixed_bytes": {
+  "0": "8f",
+  "1": "13",
+  "2": "a0",
+  "3": "77",
+  "4": "4b",
+  "5": "45",
+  "6": "59"
+ },
+ "constrained_bytes": [],
+ "profile": {
+  "0": "fixed",
+  "1": "fixed",
+  "2": "fixed",
+  "3": "fixed",
+  "4": "fixed",
+  "5": "fixed",
+  "6": "fixed"
+ },
+ "solve_s": 0.02,
+ "wall_s": 0.09,
+ "runs_open": true,
+ "wrong_input_closed": true
+}

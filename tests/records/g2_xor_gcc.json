@@ -1,0 +1,30 @@
+{
+ "ok": true,
+ "binary": "/home/claude/gatekeeper/tests/hooks/build/g2_xor_gcc",
+ "hook": "0x401180",
+ "open": "0x401170",
+ "size": 64,
+ "paths": 1,
+ "explore_s": 0.04,
+ "smt2": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun buf () (_ BitVec 512))\n(declare-fun len () (_ BitVec 64))\n(assert\n (let ((?x520 ((_ extract 487 480) buf)))\n(let (($x387 (= ?x520 (_ bv69 8))))\n(let ((?x393 ((_ extract 495 488) buf)))\n(let (($x385 (= ?x393 (_ bv97 8))))\n(let ((?x518 ((_ extract 503 496) buf)))\n(let (($x140 (= ?x518 (_ bv38 8))))\n(let ((?x382 ((_ extract 511 504) buf)))\n(let (($x141 (= ?x382 (_ bv119 8))))\n(let (($x517 (not (bvsle len (_ bv3 64)))))\n(let (($x121 (bvule ((_ extract 6 0) len) (_ bv64 7))))\n(let (($x125 (= ((_ extract 63 7) len) (_ bv0 57))))\n(let (($x209 (or (not (= ((_ extract 63 1) len) (_ bv0 63))) (= ((_ extract 0 0) len) (_ bv1 1)))))\n(and $x209 $x125 $x121 $x517 $x141 $x140 $x385 $x387))))))))))))))\n(check-sat)\n",
+ "solvable": "sat",
+ "input_hex": "77266145",
+ "min_len": 4,
+ "fixed_bytes": {
+  "0": "77",
+  "1": "26",
+  "2": "61",
+  "3": "45"
+ },
+ "constrained_bytes": [],
+ "profile": {
+  "0": "fixed",
+  "1": "fixed",
+  "2": "fixed",
+  "3": "fixed"
+ },
+ "solve_s": 0.01,
+ "wall_s": 0.05,
+ "runs_open": true,
+ "wrong_input_closed": true
+}

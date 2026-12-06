@@ -1,0 +1,564 @@
+{
+ "extract": {
+  "g1_literal_clang": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "8f13a0774b4559",
+   "min_len": 7,
+   "constrained_bytes": [],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed",
+    "4": "fixed",
+    "5": "fixed",
+    "6": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.06,
+   "solve_s": 0.02,
+   "wall_s": 0.09,
+   "warning": null
+  },
+  "g1_literal_gcc": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "8f13a0774b4559",
+   "min_len": 7,
+   "constrained_bytes": [],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed",
+    "4": "fixed",
+    "5": "fixed",
+    "6": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.05,
+   "solve_s": 0.02,
+   "wall_s": 0.07,
+   "warning": null
+  },
+  "g2_xor_clang": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "77266145",
+   "min_len": 4,
+   "constrained_bytes": [],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.04,
+   "solve_s": 0.01,
+   "wall_s": 0.06,
+   "warning": null
+  },
+  "g2_xor_gcc": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "77266145",
+   "min_len": 4,
+   "constrained_bytes": [],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.04,
+   "solve_s": 0.01,
+   "wall_s": 0.05,
+   "warning": null
+  },
+  "g3_multi_clang": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "772661450000000002004300000000000000000000000000",
+   "min_len": 24,
+   "constrained_bytes": [
+    9
+   ],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed",
+    "8": "fixed",
+    "9": 8,
+    "10": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.07,
+   "solve_s": 0.14,
+   "wall_s": 0.21,
+   "warning": null
+  },
+  "g3_multi_gcc": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "772661450000000002004300000000000000000000000000",
+   "min_len": 24,
+   "constrained_bytes": [
+    9
+   ],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed",
+    "8": "fixed",
+    "9": 8,
+    "10": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.07,
+   "solve_s": 0.16,
+   "wall_s": 0.24,
+   "warning": null
+  },
+  "g4_template_clang": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "ce336ec80000000005003700000000000000000000000000",
+   "min_len": 24,
+   "constrained_bytes": [
+    9
+   ],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed",
+    "8": "fixed",
+    "9": 8,
+    "10": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.07,
+   "solve_s": 0.16,
+   "wall_s": 0.24,
+   "warning": null
+  },
+  "g4_template_gcc": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "ce336ec80000000005003700000000000000000000000000",
+   "min_len": 24,
+   "constrained_bytes": [
+    9
+   ],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed",
+    "8": "fixed",
+    "9": 8,
+    "10": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.09,
+   "solve_s": 0.16,
+   "wall_s": 0.25,
+   "warning": null
+  },
+  "g5_equiv_clang": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "77266145",
+   "min_len": 4,
+   "constrained_bytes": [],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.07,
+   "solve_s": 0.02,
+   "wall_s": 0.09,
+   "warning": null
+  },
+  "g5_equiv_gcc": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "77266145",
+   "min_len": 4,
+   "constrained_bytes": [],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.07,
+   "solve_s": 0.01,
+   "wall_s": 0.09,
+   "warning": null
+  },
+  "g6_subset_clang": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "7726614521",
+   "min_len": 5,
+   "constrained_bytes": [],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed",
+    "4": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.06,
+   "solve_s": 0.02,
+   "wall_s": 0.08,
+   "warning": null
+  },
+  "g6_subset_gcc": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "7726614521",
+   "min_len": 5,
+   "constrained_bytes": [],
+   "profile": {
+    "0": "fixed",
+    "1": "fixed",
+    "2": "fixed",
+    "3": "fixed",
+    "4": "fixed"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.07,
+   "solve_s": 0.02,
+   "wall_s": 0.09,
+   "warning": null
+  },
+  "g7_hash_clang": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "a056a95e7afb0cc9c0198ae81300f95a",
+   "min_len": 16,
+   "constrained_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "profile": {
+    "0": "?",
+    "1": "?",
+    "2": "?",
+    "3": "?",
+    "4": "?",
+    "5": "?",
+    "6": "?",
+    "7": "?",
+    "8": "?",
+    "9": "?",
+    "10": "?",
+    "11": "?",
+    "12": "?",
+    "13": "?",
+    "14": "?",
+    "15": "?"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 1.73,
+   "solve_s": 97.1,
+   "wall_s": 98.85,
+   "warning": null
+  },
+  "g7_hash_gcc": {
+   "ok": true,
+   "paths": 1,
+   "solvable": "sat",
+   "input_hex": "0c415bf0e310019b5d8296c2bd014f7b",
+   "min_len": 16,
+   "constrained_bytes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "profile": {
+    "0": "?",
+    "1": "?",
+    "2": "?",
+    "3": "?",
+    "4": "?",
+    "5": "?",
+    "6": "?",
+    "7": "?",
+    "8": "?",
+    "9": "?",
+    "10": "?",
+    "11": "?",
+    "12": "?",
+    "13": "?",
+    "14": "?",
+    "15": "?"
+   },
+   "runs_open": true,
+   "wrong_input_closed": true,
+   "explore_s": 0.75,
+   "solve_s": 90.02,
+   "wall_s": 90.79,
+   "warning": null
+  }
+ },
+ "compare": [
+  {
+   "a": "g1_literal_gcc",
+   "b": "g1_literal_clang",
+   "expected": "identical",
+   "got": "identical",
+   "ok": true,
+   "why": "same gate, two compilers",
+   "seconds": 0.007
+  },
+  {
+   "a": "g2_xor_gcc",
+   "b": "g2_xor_clang",
+   "expected": "identical",
+   "got": "identical",
+   "ok": true,
+   "why": "same gate, two compilers",
+   "seconds": 0.003
+  },
+  {
+   "a": "g3_multi_gcc",
+   "b": "g3_multi_clang",
+   "expected": "identical",
+   "got": "identical",
+   "ok": true,
+   "why": "same gate, two compilers",
+   "seconds": 0.003
+  },
+  {
+   "a": "g4_template_gcc",
+   "b": "g4_template_clang",
+   "expected": "identical",
+   "got": "identical",
+   "ok": true,
+   "why": "same gate, two compilers",
+   "seconds": 0.003
+  },
+  {
+   "a": "g5_equiv_gcc",
+   "b": "g5_equiv_clang",
+   "expected": "identical",
+   "got": "identical",
+   "ok": true,
+   "why": "same gate, two compilers",
+   "seconds": 0.003
+  },
+  {
+   "a": "g6_subset_gcc",
+   "b": "g6_subset_clang",
+   "expected": "identical",
+   "got": "identical",
+   "ok": true,
+   "why": "same gate, two compilers",
+   "seconds": 0.003
+  },
+  {
+   "a": "g7_hash_gcc",
+   "b": "g7_hash_clang",
+   "expected": "identical",
+   "got": "identical",
+   "ok": true,
+   "why": "same gate, two compilers",
+   "seconds": 0.005
+  },
+  {
+   "a": "g2_xor_gcc",
+   "b": "g5_equiv_gcc",
+   "expected": "identical",
+   "got": "identical",
+   "ok": true,
+   "why": "same trigger, word vs byte-by-byte code",
+   "seconds": 0.002
+  },
+  {
+   "a": "g6_subset_gcc",
+   "b": "g2_xor_gcc",
+   "expected": "subset (A within B)",
+   "got": "subset (A within B)",
+   "ok": true,
+   "why": "extra condition",
+   "seconds": 0.031
+  },
+  {
+   "a": "g3_multi_gcc",
+   "b": "g2_xor_gcc",
+   "expected": "subset (A within B)",
+   "got": "subset (A within B)",
+   "ok": true,
+   "why": "multi-field contains the XOR magic",
+   "seconds": 0.009
+  },
+  {
+   "a": "g3_multi_gcc",
+   "b": "g4_template_gcc",
+   "expected": "same-template",
+   "got": "same-template",
+   "ok": true,
+   "why": "same builder, new constants",
+   "seconds": 0.013,
+   "fixed_byte_values_A_vs_B": {
+    "0": "77/ce",
+    "1": "26/33",
+    "2": "61/6e",
+    "3": "45/c8",
+    "8": "02/05",
+    "10": "43/37"
+   }
+  },
+  {
+   "a": "g1_literal_gcc",
+   "b": "g2_xor_gcc",
+   "expected": "different",
+   "got": "different",
+   "ok": true,
+   "why": "unrelated magic",
+   "seconds": 0.013
+  },
+  {
+   "a": "g2_xor_clang",
+   "b": "g5_equiv_clang",
+   "expected": "identical",
+   "got": "identical",
+   "ok": true,
+   "why": "same trigger, word vs byte-by-byte code",
+   "seconds": 0.002
+  },
+  {
+   "a": "g6_subset_clang",
+   "b": "g2_xor_clang",
+   "expected": "subset (A within B)",
+   "got": "subset (A within B)",
+   "ok": true,
+   "why": "extra condition",
+   "seconds": 0.007
+  },
+  {
+   "a": "g3_multi_clang",
+   "b": "g2_xor_clang",
+   "expected": "subset (A within B)",
+   "got": "subset (A within B)",
+   "ok": true,
+   "why": "multi-field contains the XOR magic",
+   "seconds": 0.007
+  },
+  {
+   "a": "g3_multi_clang",
+   "b": "g4_template_clang",
+   "expected": "same-template",
+   "got": "same-template",
+   "ok": true,
+   "why": "same builder, new constants",
+   "seconds": 0.01,
+   "fixed_byte_values_A_vs_B": {
+    "0": "77/ce",
+    "1": "26/33",
+    "2": "61/6e",
+    "3": "45/c8",
+    "8": "02/05",
+    "10": "43/37"
+   }
+  },
+  {
+   "a": "g1_literal_clang",
+   "b": "g2_xor_clang",
+   "expected": "different",
+   "got": "different",
+   "ok": true,
+   "why": "unrelated magic",
+   "seconds": 0.013
+  },
+  {
+   "a": "g3_multi_gcc",
+   "b": "g4_template_clang",
+   "expected": "same-template",
+   "got": "same-template",
+   "ok": true,
+   "why": "template across compilers",
+   "seconds": 0.009,
+   "fixed_byte_values_A_vs_B": {
+    "0": "77/ce",
+    "1": "26/33",
+    "2": "61/6e",
+    "3": "45/c8",
+    "8": "02/05",
+    "10": "43/37"
+   }
+  }
+ ],
+ "summary": {
+  "binaries": 14,
+  "input_opens_real_binary": 14,
+  "compare_correct": 18,
+  "compare_total": 18
+ }
+}
